@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=28d98dbd0e3b1bfce3e55a33a797aab60b5993a5bd70a3ed04bc840065c2fbce -->
+<!-- phil-dev source-sha256=a46630676922115870ac7347e125233a1a7751120435e63195d4ae8f6c035e50 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/curated-lists-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-29
+
+### Ajouté
+
+- La page des listes d'un membre montre les invitations qui lui sont faites, avec le titre, la description et le
+  propriétaire de chaque liste, et prend sa réponse.
+- La page d'une liste montre à son propriétaire les membres qui n'ont pas répondu, et lui permet d'annuler une invitation.
+- L'export des données personnelles donne les listes où le membre est invité, `invitations`.
+
+### Modifié
+
+- **Rupture.** Le membre que nomme un propriétaire devient collaborateur une fois qu'il accepte, et non plus aussitôt. Le
+  bundle exige `phil/curated-lists` 0.3, dont la table des collaborateurs gagne une colonne : une migration accompagne la
+  montée de version, que décrit [UPGRADE.fr.md](UPGRADE.fr.md).
 
 ## 0.1.0-alpha - 2026-12-26
 
